@@ -1,0 +1,14 @@
+DKP Auto Scan - OpenCV Lite
+Upstream: OpenCV 4.12.0
+https://github.com/opencv/opencv
+Modifications by DKP Auto Scan, 2026:
+A reduced Android ARM64 build was created using
+selected OpenCV modules and build options.
+The ARM64 native library in the Android AAR
+was replaced with this reduced build.
+Original license and copyright notices are retained.
+Additional upstream third-party license documents
+are included for reference. Their presence does not
+imply that every listed component is linked into
+the distributed binary.
+This is not an official OpenCV distribution.
