@@ -3,117 +3,258 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ДКП Авто Скан — автономное оформление купли-продажи автомобиля.">
-<title>Официальный сайт — ДКП Авто Скан</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#10233F">
+<title>ДКП Авто Скан — договор купли-продажи автомобиля</title>
+<meta name="description" content="Оформление договора купли-продажи автомобиля на Android. Сканирование паспорта и СТС, ДКП, акт и расписка. Локальная обработка без интернета.">
+<link rel="canonical" href="https://pigovich.github.io/dkp-auto-scan/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="ДКП Авто Скан">
+<meta property="og:description" content="Сканируй. Оформляй. Подписывай.">
+<meta property="og:url" content="https://pigovich.github.io/dkp-auto-scan/">
+<meta property="og:image" content="https://pigovich.github.io/dkp-auto-scan/assets/banner.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="premium.css">
 </head>
-<body>
-<header>
+<body class="premium">
+<header class="premium-header">
 <div class="container nav">
 <a class="brand" href="index.html">
 <img src="assets/logo.png" alt="">
 <span>ДКП Авто Скан</span>
 </a>
-<nav>
-<a href="index.html">Главная</a>
-<a href="privacy.html">Конфиденциальность</a>
+<nav aria-label="Основное меню">
+<a href="#features">Возможности</a>
+<a href="#security">Безопасность</a>
+<a href="#faq">FAQ</a>
 <a href="support.html">Поддержка</a>
 </nav>
 </div>
 </header>
 <main>
-<section class="hero">
-<div class="container hero-grid">
-<div>
-<div class="eyebrow">DKP AUTO SCAN</div>
-<h1>Сканируй.<br>Оформляй.<br>Подписывай.</h1>
-<p>Оформление купли-продажи автомобиля прямо на смартфоне. Без регистрации и подключения к интернету.</p>
-<p><span class="status">Android · Подготовка к публикации</span></p>
-<a class="button" href="#features">Возможности приложения</a>
+<section class="premium-hero">
+<div class="container premium-hero-grid">
+<div class="hero-copy">
+<span class="premium-tag">
+<span class="status-dot"></span>
+Android · Подготовка к релизу
+</span>
+<h1>Продажа автомобиля.<br>
+<span>Теперь проще.</span></h1>
+<p class="hero-description">
+От сканирования документов до готового
+договора купли-продажи — в одном приложении.
+</p>
+<div class="hero-actions">
+<a class="premium-button" href="#release">
+Скоро в RuStore
+</a>
+<a class="outline-button" href="#features">
+Подробнее
+</a>
 </div>
-<img class="hero-image" src="assets/banner.jpg" alt="Автомобиль">
+<div class="hero-trust">
+<span>Без регистрации</span>
+<span>Без интернета</span>
+</div>
+</div>
+<div class="hero-visual">
+<div class="visual-glow"></div>
+<img src="assets/banner.jpg"
+class="premium-car"
+alt="Автомобиль">
+<div class="float-card float-top">
+<div class="float-icon">OCR</div>
+<div>
+<strong>Умное сканирование</strong>
+<small>Локальная обработка</small>
+</div>
+</div>
+<div class="float-card float-bottom">
+<div class="float-icon green">256</div>
+<div>
+<strong>Защита данных</strong>
+<small>Шифрование AES-256</small>
+</div>
+</div>
+</div>
 </div>
 </section>
-<section class="section" id="features">
+<section class="metrics">
+<div class="container metrics-grid">
+<div>
+<strong>100%</strong>
+<span>Автономная работа приложения</span>
+</div>
+<div>
+<strong>AES-256</strong>
+<span>Шифрование базы договоров</span>
+</div>
+<div>
+<strong>3</strong>
+<span>Документа для сделки</span>
+</div>
+<div>
+<strong>Android 8+</strong>
+<span>ARM64-устройства</span>
+</div>
+</div>
+</section>
+<section class="premium-section" id="features">
 <div class="container">
-<h2 class="section-title">Всё необходимое для сделки</h2>
-<div class="grid">
-<article class="card">
-<span class="number">01</span>
-<h3>Сканирование документов</h3>
+<div class="section-heading">
+<span class="section-label">ВОЗМОЖНОСТИ</span>
+<h2>Всё необходимое для сделки</h2>
+<p>От первого сканирования до подписания документов.</p>
+</div>
+<div class="feature-grid">
+<article class="feature-card">
+<span class="feature-icon">01</span>
+<h3>Умное сканирование</h3>
 <p>Распознавание паспорта и СТС с помощью локальных OCR-моделей.</p>
 </article>
-<article class="card">
-<span class="number">02</span>
+<article class="feature-card">
+<span class="feature-icon">02</span>
 <h3>Договор купли-продажи</h3>
-<p>Пошаговое заполнение договора с автоматическим сохранением черновика.</p>
+<p>Удобный пошаговый мастер с автоматическим сохранением черновиков.</p>
 </article>
-<article class="card">
-<span class="number">03</span>
+<article class="feature-card">
+<span class="feature-icon">03</span>
 <h3>Комплект документов</h3>
-<p>Договор, акт приёма-передачи и расписка в формате PDF.</p>
+<p>ДКП, акт приёма-передачи и расписка в формате PDF.</p>
 </article>
-<article class="card">
-<span class="number">04</span>
-<h3>Защита данных</h3>
+<article class="feature-card">
+<span class="feature-icon">04</span>
+<h3>Защита информации</h3>
 <p>Зашифрованная база данных, PIN-код и биометрическая авторизация.</p>
 </article>
-<article class="card">
-<span class="number">05</span>
-<h3>Резервное копирование</h3>
-<p>Экспорт договоров в защищённый паролем архив.</p>
+<article class="feature-card">
+<span class="feature-icon">05</span>
+<h3>Печать и отправка</h3>
+<p>Сохраняйте документы, отправляйте их и печатайте средствами Android.</p>
 </article>
-<article class="card">
-<span class="number">06</span>
-<h3>Полностью офлайн</h3>
-<p>Основные функции работают без подключения к интернету.</p>
+<article class="feature-card">
+<span class="feature-icon">06</span>
+<h3>Резервные копии</h3>
+<p>Переносите договоры с помощью зашифрованного архива.</p>
 </article>
 </div>
 </div>
 </section>
-<section class="section">
+<section class="premium-section workflow">
 <div class="container">
-<h2 class="section-title">Как это работает</h2>
-<div class="grid">
-<div class="card">
-<span class="number">1</span>
-<h3>Отсканируйте</h3>
-<p>Добавьте документы продавца, покупателя и автомобиля.</p>
+<div class="section-heading">
+<span class="section-label">КАК ЭТО РАБОТАЕТ</span>
+<h2>Три простых шага</h2>
 </div>
-<div class="card">
-<span class="number">2</span>
+<div class="workflow-grid">
+<article>
+<div class="step-number">01</div>
+<h3>Отсканируйте</h3>
+<p>Добавьте документы участников сделки и автомобиля.</p>
+</article>
+<article>
+<div class="step-number">02</div>
 <h3>Проверьте</h3>
 <p>Сверьте распознанные сведения с оригиналами документов.</p>
+</article>
+<article>
+<div class="step-number">03</div>
+<h3>Подпишите</h3>
+<p>Создайте PDF, распечатайте и подпишите документы.</p>
+</article>
 </div>
-<div class="card">
-<span class="number">3</span>
-<h3>Оформите</h3>
-<p>Сформируйте PDF, распечатайте и подпишите документы.</p>
+</div>
+</section>
+<section class="premium-section" id="security">
+<div class="container">
+<div class="security-panel">
+<div>
+<span class="section-label">КОНФИДЕНЦИАЛЬНОСТЬ</span>
+<h2>Ваши документы.<br>Под вашим контролем.</h2>
+<p>Приложение обрабатывает документы непосредственно
+на смартфоне и не отправляет их на сервер разработчика.</p>
+<a class="outline-button" href="privacy.html">
+Политика конфиденциальности
+</a>
+</div>
+<div class="security-items">
+<div><strong>AES-256</strong><span>Шифрование базы данных</span></div>
+<div><strong>PIN и биометрия</strong><span>Ограничение доступа</span></div>
+<div><strong>Офлайн OCR</strong><span>Локальное распознавание</span></div>
+<div><strong>Автоблокировка</strong><span>Защита при бездействии</span></div>
 </div>
 </div>
 </div>
 </section>
-<section class="section">
+<section class="premium-section" id="screenshots" hidden>
 <div class="container">
-<div class="card">
-<h2>Ваши документы остаются под вашим контролем</h2>
-<p>Приложение не требует аккаунта и не отправляет документы на сервер разработчика. При самостоятельной отправке PDF или резервной копии ответственность за выбор получателя лежит на пользователе.</p>
-<p><a href="privacy.html">Подробнее о конфиденциальности</a></p>
+<div class="section-heading">
+<span class="section-label">ИНТЕРФЕЙС</span>
+<h2>Удобство в каждой детали</h2>
 </div>
+<div class="screens-grid">
+<img src="assets/screens/home.png" loading="lazy" alt="Главный экран">
+<img src="assets/screens/scan.png" loading="lazy" alt="Сканирование">
+<img src="assets/screens/contract.png" loading="lazy" alt="Договор">
+</div>
+</div>
+</section>
+<section class="premium-section" id="faq">
+<div class="container faq-container">
+<div class="section-heading">
+<span class="section-label">FAQ</span>
+<h2>Частые вопросы</h2>
+</div>
+<details>
+<summary>Нужен ли интернет?</summary>
+<p>Нет. Распознавание, заполнение договоров и создание PDF выполняются локально.</p>
+</details>
+<details>
+<summary>Какие документы можно сформировать?</summary>
+<p>Договор купли-продажи, акт приёма-передачи и расписку о получении денежных средств.</p>
+</details>
+<details>
+<summary>Нужно ли проверять результаты сканирования?</summary>
+<p>Да. OCR может ошибаться. Перед подписанием обязательно сверяйте сведения с оригиналами.</p>
+</details>
+<details>
+<summary>Можно ли перенести договоры на другой телефон?</summary>
+<p>Да. Используйте защищённую резервную копию и функцию восстановления.</p>
+</details>
+<details>
+<summary>Передаются ли паспортные данные разработчику?</summary>
+<p>Приложение не предусматривает отправку документов на сервер разработчика. При самостоятельном экспорте PDF данные могут передаваться выбранному получателю.</p>
+</details>
+<details>
+<summary>Где скачать приложение?</summary>
+<p>Приложение готовится к публикации в RuStore. Ссылка появится после выхода релиза.</p>
+</details>
+</div>
+</section>
+<section class="release-section" id="release">
+<div class="container release-panel">
+<img src="assets/logo.png" alt="" width="76" height="76">
+<h2>ДКП Авто Скан</h2>
+<p>Сканируй. Оформляй. Подписывай.</p>
+<span class="premium-tag">Скоро в RuStore</span>
+<p><a href="support.html">Связаться с разработчиком</a></p>
 </div>
 </section>
 </main>
 <footer>
-<div class="container">
+<div class="container premium-footer">
+<div>
+<strong>ДКП Авто Скан</strong>
+<p>© 2026 DKP Auto Scan</p>
+</div>
 <div class="footer-links">
-<a href="privacy.html">Политика конфиденциальности</a>
+<a href="privacy.html">Конфиденциальность</a>
 <a href="terms.html">Условия использования</a>
 <a href="licenses.html">Лицензии</a>
 <a href="support.html">Поддержка</a>
 </div>
-<p>© 2026 ДКП Авто Скан</p>
-<p>Сканируй. Оформляй. Подписывай.</p>
 </div>
 </footer>
 </body>
